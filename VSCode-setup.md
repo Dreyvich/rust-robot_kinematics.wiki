@@ -31,6 +31,14 @@ In the folder .vscode/ of your project (automatically created when using VSCode 
 		},
 		{
 			"type": "cargo",
+			"command": "fix",
+			"problemMatcher": [
+				"$rustc"
+			],
+			"label": "rust: cargo fix"
+		},
+		{
+			"type": "cargo",
 			"command": "doc",
 			"problemMatcher": [
 				"$rustc"
